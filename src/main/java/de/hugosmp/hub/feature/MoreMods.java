@@ -88,7 +88,7 @@ public class MoreMods {
             }
         }
         if (joinTicks > 0 && --joinTicks == 0 && C.joinCmd && !C.joinCommand.isBlank())
-            p.connection.sendCommand(C.joinCommand.replace("/", "").trim());
+            mc.player.connection.sendCommand(C.joinCommand.replace("/", "").trim());
     }
 
     private static void drawItems(GuiGraphics g, Minecraft mc) {
